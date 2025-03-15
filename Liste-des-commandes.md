@@ -18,6 +18,9 @@
 
 ## TOUS
 
+### Afficher la latence du Bot
+`/ping`
+
 ### Acheter un item
 `+buy-item <item short name> <amount>`
 
