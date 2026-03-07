@@ -1,125 +1,271 @@
-# **Liste des commandes disponibles :**
+# Liste des commandes
 
-## MAFIEUX UNIQUEMENT
+Dernière mise à jour : 7 mars 2026 à 15:07
 
-### Voler
-`+rob` ou `+steal`
+---
 
-### Faire la Catin
-`+slut`
+💰 **Économie**
 
-### Faire un crime
-`+crime`
+**Commandes**
 
-## NORMAUX UNIQUEMENT
+- `/slut`
+  - Faire la catin (nécessite le rôle Mafieux)
 
-### Partir a l'aventure
-`+adventure` ou `+adv`
+- `/crime`
+  - Faire un crime (nécessite le rôle Mafieux)
 
-## TOUS
+- `/work`
+  - Travailler pour gagner de l'argent
 
-### Afficher la latence du Bot
-`/ping`
+- `/adventure`
+  - Partir à l'aventure
+  - Aliases: `/aventure`, `/adv`, `/av`
 
-### Acheter un item
-`+buy-item <item short name> <amount>`
+- `/rob`
+  - Voler quelqu'un (nécessite le rôle Mafieux)
+  - Aliases: `/steal`
 
-### Donner un item
-`+give-item <member> <item short name> <amount>`
 
-### Utiliser un item
-`+use <item short name> <amount>`
+BoukiBot | 7 mars 2026 à 15:07
 
-### Affiche la liste des roles avec salaire
-`+list-roles`
+---
 
-### Recolter votre salaire
-`+collect`
+🏦 **Banque**
 
-### Ouvrir son inventaire
-`+inventory [page]`
+**Commandes**
 
-### Ouvrir l'inventaire d'un utilisateur
-`+user-inventory <member> [page]`
+- `/balance`
+  - Afficher votre solde ou celui d'un autre utilisateur
+  - Aliases: `/bal`, `/bl`
 
-### Ouvrir la boutique du serveur
-`+catalog [item short name]` ou `+shop`
+- `/deposit`
+  - Déposer de l'argent à la banque
+  - Aliases: `/dep`, `/dp`
 
-### Afficher les stats du serveur
-`+stats`
+- `/withdraw`
+  - Retirer de l'argent de la banque
+  - Aliases: `/with`
 
-### Jouer au blackjack
-`+blackjack <amount or all>` ou `+bj`
+- `/give`
+  - Donner de l'argent à quelqu'un
+  - Aliases: `/pay`
 
-### Jouer a la roulette
-`+roulette <amount or all> <space>` ou `+rl`
+- `/leaderboard`
+  - Afficher le classement du serveur
+  - Aliases: `/lb`
 
-### Travailler
-`+work`
 
-### Afficher votre solde
-`+balance` ou `+bal`
+BoukiBot | 7 mars 2026 à 15:07
 
-### Déposer de l'argent a la banque
-`+deposit <amount>` ou `+dep`
+---
 
-### Retirer de l'argent de la banque
-`+withdraw <amount>` ou `+with`
+🎲 **Jeux**
 
-### Donner de son argent a quelqu'un
-`+give <member> <amount or all>` ou `+pay`
+**Commandes**
 
-### Afficher le classement de l'argent du serveur
-`+leaderboard [page] [-cash | -bank | -total]` ou `+lb`
+- `/blackjack`
+  - Jouer au blackjack
+  - Aliases: `/bj`
 
-### Afficher toutes les commandes
-`+help` ou `+info`
+- `/roulette`
+  - Jouer à la roulette
+  - Aliases: `/rl`
 
-### Contrôler les différents modules du bot
-`+module <module, ex : work>` ou `+moduleinfo`
 
-## ADMINISTRATION
+BoukiBot | 7 mars 2026 à 15:07
 
-### Ajouter de l'argent
-`+add-money <member> <amount>`
+---
 
-### Retirer de l'argent
-`+remove-money <member> <amount> [cash/bank]`
+🎒 **Items**
 
-### Supprime de l'argent à un rôle
-`+remove-money-role <role> <amount>`
+**Commandes**
 
-### Modifier la variable d'un module
-`+change <module> <variable> <new value>`
+- `/buy-item`
+  - Acheter un item de la boutique
+  - Aliases: `/get-item`, `/buy`
 
-### Changer la devise du Bot
-`+change-currency <new emoji name>`
+- `/give-item`
+  - Donner un item à quelqu'un
 
-### Set income reset
-`+set-income-reset <false/true>`
+- `/use`
+  - Utiliser un item de votre inventaire
+  - Aliases: `/use-item`
 
-### Retirer un item a quelqu'un
-`+remove-user-item <member> <item short name> <amount>`
+- `/inventory`
+  - Ouvrir votre inventaire
 
-### Ajouter un item a quelqu'un
-`+spawn-item <player pinged> <item short name> [amount]`
+- `/user-inventory`
+  - Ouvrir l'inventaire d'un utilisateur
 
-### Met à jour le classement
-`+clean-leaderboard`
+- `/catalog`
+  - Afficher la boutique du serveur
+  - Aliases: `/items`, `/item-list`, `/list-items`, `/shop`
 
-### Créer un item
-`+create-item`
 
-### Supprimer un item
-`+delete-item <item short name>`
+BoukiBot | 7 mars 2026 à 15:07
 
-### Ajouter un role a salaire
-`+add-income-role <role pinged> <income>`
+---
 
-### Retirer un role avec salaire
-`+remove-income-role <role pinged>`
+⚙️ **Administration**
 
-### Mettre a jour un salaire
-`+update-income`
+**Commandes**
 
-_**Pour plus d'infos demandez moi de l'aide (@Bryan_Drouet).**_
+- `/add-money`
+  - Ajouter de l'argent à un membre
+
+- `/remove-money`
+  - Retirer de l'argent à un membre
+
+- `/remove-money-role`
+  - Retirer de l'argent à tous les membres d'un rôle
+
+- `/change`
+  - Modifier la variable d'un module
+  - Aliases: `/edit`
+
+- `/change-currency`
+  - Changer la devise du bot
+
+- `/set-income-reset`
+  - Activer/désactiver le reset de salaire
+
+- `/module`
+  - Afficher les infos d'un module
+  - Aliases: `/moduleinfo`
+
+- `/delete-item`
+  - Supprimer un item de la boutique
+  - Aliases: `/remove-item`
+
+- `/remove-user-item`
+  - Retirer un item à un utilisateur
+
+- `/spawn-item`
+  - Donner un item à quelqu'un (admin)
+
+- `/clean-leaderboard`
+  - Nettoyer le classement (supprimer les utilisateurs partis)
+  - Aliases: `/clean-lb`
+
+- `/create-item`
+  - (Pas de description fournie)
+  - Aliases: `/new-item`, `/item-create`
+
+
+BoukiBot | 7 mars 2026 à 15:07
+
+---
+
+💼 **Rôles & Salaires**
+
+**Commandes**
+
+- `/add-income-role`
+  - Ajouter un rôle à salaire
+
+- `/remove-income-role`
+  - Retirer un rôle avec salaire
+  - Aliases: `/delete-income-role`
+
+- `/list-roles`
+  - Afficher la liste des rôles avec salaire
+  - Aliases: `/list-income-roles`, `/list-role-income`, `/list-incomes`, `/list-role`
+
+- `/update-income`
+  - Mettre à jour les salaires de tous les utilisateurs
+
+- `/collect`
+  - Récolter votre salaire
+  - Aliases: `/get-salary`, `/update-income-solo`
+
+
+BoukiBot | 7 mars 2026 à 15:07
+
+---
+
+📝 **Posts**
+
+**Commandes**
+
+- `/poster`
+  - Créer un nouveau post RP/HRP
+
+- `/modifier`
+  - Modifie un post existant.
+
+- `/supprimer`
+  - Supprime un post existant.
+
+
+BoukiBot | 7 mars 2026 à 15:07
+
+---
+
+📋 **Divers**
+
+**Commandes**
+
+- `/ping`
+  - Affiche la latence du bot
+
+- `/help`
+  - Afficher toutes les commandes
+  - Aliases: `/info`
+
+- `/stats`
+  - Afficher les stats économiques du serveur
+  - Aliases: `/economy-stats`, `/statistics`
+
+
+BoukiBot | 7 mars 2026 à 15:07
+
+---
+
+📊 **Sondages**
+
+**Commandes**
+
+- `/creer_sondage`
+  - Crée un sondage avec des options avancées
+
+- `/supprimer_sondage`
+  - Supprime un sondage existant
+
+- `/modifier_sondage`
+  - Modifier un sondage (créateur ou gérant)
+
+
+BoukiBot | 7 mars 2026 à 15:07
+
+---
+
+📢 **Annonces**
+
+**Commandes**
+
+- `/annonce envoyer`
+  - Envoie une annonce dans un salon
+
+- `/annonce aperçu`
+  - Prévisualise une annonce
+
+- `/annonce liste`
+  - Liste toutes les annonces disponibles
+
+- `/annonce créer`
+  - Crée une nouvelle annonce
+
+- `/annonce modifier`
+  - Modifie une annonce existante
+
+- `/annonce supprimer`
+  - Supprime une annonce
+
+- `/annonce champ-ajouter`
+  - Ajoute un champ à une annonce
+
+- `/annonce champ-supprimer`
+  - Supprime un champ d'une annonce
+
+
+BoukiBot | 7 mars 2026 à 15:07
